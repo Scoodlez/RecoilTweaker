@@ -1,0 +1,1143 @@
+{
+  "639af924d0446708ee62294e": {
+    "Name": "launcher_ak_toz_gp25_40_vog_settings",
+    "RecoilForceBack": 500,
+    "RecoilForceUp": 230,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "639c3fbbd0446708ee622ee9": {
+    "Name": "launcher_ar15_colt_m203_40x46_settings",
+    "RecoilForceBack": 450,
+    "RecoilForceUp": 183,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "627e14b21713922ded6f2c15": {
+    "Name": "weapon_accuracy_inernational_axmc_86x70",
+    "RecoilForceBack": 972,
+    "RecoilForceUp": 468,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5c07c60e0db834002330051f": {
+    "Name": "weapon_adar_2-15_556x45",
+    "RecoilForceBack": 344,
+    "RecoilForceUp": 120,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "674d6121c09f69dfb201a888": {
+    "Name": "weapon_aklys_defense_velociraptor_762x35",
+    "RecoilForceBack": 310,
+    "RecoilForceUp": 115,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "676bf44c5539167c3603e869": {
+    "Name": "weapon_bazalt_rshg2_725",
+    "RecoilForceBack": 150,
+    "RecoilForceUp": 180,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "6259b864ebedf17603599e88": {
+    "Name": "weapon_benelli_m3_s90_12g",
+    "RecoilForceBack": 595,
+    "RecoilForceUp": 336,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5cadc190ae921500103bb3b6": {
+    "Name": "weapon_beretta_m9a3_9x19",
+    "RecoilForceBack": 280,
+    "RecoilForceUp": 404,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5e00903ae9dc277128008b87": {
+    "Name": "weapon_bt_mp9_9x19",
+    "RecoilForceBack": 254,
+    "RecoilForceUp": 54,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5de7bd7bfd6b4e6e2276dc25": {
+    "Name": "weapon_bt_mp9n_9x19",
+    "RecoilForceBack": 254,
+    "RecoilForceUp": 51,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "624c2e8614da335f1e034d8c": {
+    "Name": "weapon_chiappa_rhino_200ds_9x19",
+    "RecoilForceBack": 200,
+    "RecoilForceUp": 306,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "61a4c8884f95bc3b2c5dc96f": {
+    "Name": "weapon_chiappa_rhino_50ds_9x33R",
+    "RecoilForceBack": 280,
+    "RecoilForceUp": 383,
+    "RecoilPosZMult": 0.5,
+    "RecolDispersion": 10
+  },
+  "5cadfbf7ae92152ac412eeef": {
+    "Name": "weapon_ckib_ash_12_127x55",
+    "RecoilForceBack": 425,
+    "RecoilForceUp": 128,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "60db29ce99594040e04c4a27": {
+    "Name": "weapon_ckib_mc_255_12g",
+    "RecoilForceBack": 486,
+    "RecoilForceUp": 364,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 13
+  },
+  "5cdeb229d7f00c000e7ce174": {
+    "Name": "weapon_ckib_nsv_utes_127x108",
+    "RecoilForceBack": 165,
+    "RecoilForceUp": 26,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "606587252535c57a13424cfd": {
+    "Name": "weapon_cmmg_mk47_762x39",
+    "RecoilForceBack": 377,
+    "RecoilForceUp": 152,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5e81c3cbac2bb513793cdc75": {
+    "Name": "weapon_colt_m1911a1_1143x23",
+    "RecoilForceBack": 355,
+    "RecoilForceUp": 451,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5f36a0e5fbf956000b716b65": {
+    "Name": "weapon_colt_m45a1_1143x23",
+    "RecoilForceBack": 325,
+    "RecoilForceUp": 438,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5447a9cd4bdc2dbd208b4567": {
+    "Name": "weapon_colt_m4a1_556x45",
+    "RecoilForceBack": 342,
+    "RecoilForceUp": 119,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5b0bbe4e5acfc40dc528a72d": {
+    "Name": "weapon_dsa_sa58_762x51",
+    "RecoilForceBack": 423,
+    "RecoilForceUp": 194,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 11
+  },
+  "5c488a752e221602b412af63": {
+    "Name": "weapon_dt_mdr_556x45",
+    "RecoilForceBack": 242,
+    "RecoilForceUp": 74,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5dcbd56fdbd3d91b3e5468d5": {
+    "Name": "weapon_dt_mdr_762x51",
+    "RecoilForceBack": 348,
+    "RecoilForceUp": 133,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "5e81ebcd8e146c7080625e15": {
+    "Name": "weapon_fn_40gl_s",
+    "RecoilForceBack": 460,
+    "RecoilForceUp": 230,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "5d3eb3b0a4b93615055e84d2": {
+    "Name": "weapon_fn_five_seven_57x28",
+    "RecoilForceBack": 240,
+    "RecoilForceUp": 281,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5d67abc1a4b93614ec50137f": {
+    "Name": "weapon_fn_five_seven_57x28_fde",
+    "RecoilForceBack": 240,
+    "RecoilForceUp": 281,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 13
+  },
+  "6184055050224f204c1da540": {
+    "Name": "weapon_fn_mk16_556x45",
+    "RecoilForceBack": 312,
+    "RecoilForceUp": 100,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 10
+  },
+  "618428466ef05c2ce828f218": {
+    "Name": "weapon_fn_mk16_556x45_fde",
+    "RecoilForceBack": 312,
+    "RecoilForceUp": 100,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 10
+  },
+  "6183afd850224f204c1da514": {
+    "Name": "weapon_fn_mk17_762x51",
+    "RecoilForceBack": 404,
+    "RecoilForceUp": 162,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 12
+  },
+  "6165ac306ef05c2ce828ef74": {
+    "Name": "weapon_fn_mk17_762x51_fde",
+    "RecoilForceBack": 404,
+    "RecoilForceUp": 162,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 12
+  },
+  "5cc82d76e24e8d00134b4b83": {
+    "Name": "weapon_fn_p90_57x28",
+    "RecoilForceBack": 243,
+    "RecoilForceUp": 54,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "5a7ae0c351dfba0017554310": {
+    "Name": "weapon_glock_glock_17_gen3_9x19",
+    "RecoilForceBack": 260,
+    "RecoilForceUp": 311,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5b1fa9b25acfc40018633c01": {
+    "Name": "weapon_glock_glock_18c_gen3_9x19",
+    "RecoilForceBack": 286,
+    "RecoilForceUp": 306,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 8
+  },
+  "63088377b5cd696784087147": {
+    "Name": "weapon_glock_glock_19x_9x19",
+    "RecoilForceBack": 250,
+    "RecoilForceUp": 302,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5bb2475ed4351e00853264e3": {
+    "Name": "weapon_hk_416a5_556x45",
+    "RecoilForceBack": 358,
+    "RecoilForceUp": 125,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "6176aca650224f204c1da3fb": {
+    "Name": "weapon_hk_g28_762x51",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 146,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "623063e994fc3f7b302a9696": {
+    "Name": "weapon_hk_g36_556x45",
+    "RecoilForceBack": 284,
+    "RecoilForceUp": 101,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5d2f0d8048f0356c925bc3b0": {
+    "Name": "weapon_hk_mp5_kurtz_9x19",
+    "RecoilForceBack": 267,
+    "RecoilForceUp": 57,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5926bb2186f7744b1c6c6e60": {
+    "Name": "weapon_hk_mp5_navy3_9x19",
+    "RecoilForceBack": 275,
+    "RecoilForceUp": 56,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5ba26383d4351e00334c93d9": {
+    "Name": "weapon_hk_mp7a1_46x30",
+    "RecoilForceBack": 178,
+    "RecoilForceUp": 50,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "5bd70322209c4d00d7167b8f": {
+    "Name": "weapon_hk_mp7a2_46x30",
+    "RecoilForceBack": 178,
+    "RecoilForceUp": 50,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5fc3e272f8b6a877a729eac5": {
+    "Name": "weapon_hk_ump_1143x23",
+    "RecoilForceBack": 240,
+    "RecoilForceUp": 72,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 18
+  },
+  "6193a720f8ee7e52e42109ed": {
+    "Name": "weapon_hk_usp_45",
+    "RecoilForceBack": 295,
+    "RecoilForceUp": 410,
+    "RecoilPosZMult": 0.5,
+    "RecolDispersion": 8
+  },
+  "66992b349950f5f4cd06029f": {
+    "Name": "weapon_iwi_uzi_9x19",
+    "RecoilForceBack": 254,
+    "RecoilForceUp": 54,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "6680304edadb7aa61d00cef0": {
+    "Name": "weapon_iwi_uzi_pro_pistol_9x19",
+    "RecoilForceBack": 203,
+    "RecoilForceUp": 59,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "668e71a8dadf42204c032ce1": {
+    "Name": "weapon_iwi_uzi_pro_smg_9x19",
+    "RecoilForceBack": 198,
+    "RecoilForceUp": 56,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5ac66cb05acfc40198510a10": {
+    "Name": "weapon_izhmash_ak101_556x45",
+    "RecoilForceBack": 287,
+    "RecoilForceUp": 99,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 7
+  },
+  "5ac66d015acfc400180ae6e4": {
+    "Name": "weapon_izhmash_ak102_556x45",
+    "RecoilForceBack": 298,
+    "RecoilForceUp": 105,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 7
+  },
+  "5ac66d2e5acfc43b321d4b53": {
+    "Name": "weapon_izhmash_ak103_762x39",
+    "RecoilForceBack": 372,
+    "RecoilForceUp": 135,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 9
+  },
+  "5ac66d725acfc43b321d4b60": {
+    "Name": "weapon_izhmash_ak104_762x39",
+    "RecoilForceBack": 385,
+    "RecoilForceUp": 140,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 9
+  },
+  "5ac66d9b5acfc4001633997a": {
+    "Name": "weapon_izhmash_ak105_545x39",
+    "RecoilForceBack": 371,
+    "RecoilForceUp": 120,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "6499849fc93611967b034949": {
+    "Name": "weapon_izhmash_ak12_545x39",
+    "RecoilForceBack": 302,
+    "RecoilForceUp": 100,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5bf3e03b0db834001d2c4a9c": {
+    "Name": "weapon_izhmash_ak74_545x39",
+    "RecoilForceBack": 322,
+    "RecoilForceUp": 120,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5ac4cd105acfc40016339859": {
+    "Name": "weapon_izhmash_ak74m_545x39",
+    "RecoilForceBack": 318,
+    "RecoilForceUp": 118,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5644bd2b4bdc2d3b4c8b4572": {
+    "Name": "weapon_izhmash_ak74n_545x39",
+    "RecoilForceBack": 322,
+    "RecoilForceUp": 120,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "59d6088586f774275f37482f": {
+    "Name": "weapon_izhmash_akm_762x39",
+    "RecoilForceBack": 378,
+    "RecoilForceUp": 149,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5a0ec13bfcdbcb00165aa685": {
+    "Name": "weapon_izhmash_akmn_762x39",
+    "RecoilForceBack": 379,
+    "RecoilForceUp": 149,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "59ff346386f77477562ff5e2": {
+    "Name": "weapon_izhmash_akms_762x39",
+    "RecoilForceBack": 378,
+    "RecoilForceUp": 149,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5abcbc27d8ce8700182eceeb": {
+    "Name": "weapon_izhmash_akmsn_762x39",
+    "RecoilForceBack": 378,
+    "RecoilForceUp": 149,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5bf3e0490db83400196199af": {
+    "Name": "weapon_izhmash_aks74_545x39",
+    "RecoilForceBack": 322,
+    "RecoilForceUp": 120,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5ab8e9fcd8ce870019439434": {
+    "Name": "weapon_izhmash_aks74n_545x39",
+    "RecoilForceBack": 322,
+    "RecoilForceUp": 120,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "57dc2fa62459775949412633": {
+    "Name": "weapon_izhmash_aks74u_545x39",
+    "RecoilForceBack": 365,
+    "RecoilForceUp": 129,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "5839a40f24597726f856b511": {
+    "Name": "weapon_izhmash_aks74ub_545x39",
+    "RecoilForceBack": 365,
+    "RecoilForceUp": 129,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "583990e32459771419544dd2": {
+    "Name": "weapon_izhmash_aks74un_545x39",
+    "RecoilForceBack": 365,
+    "RecoilForceUp": 129,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "5bfd297f0db834001a669119": {
+    "Name": "weapon_izhmash_mosin_infantry_762x54",
+    "RecoilForceBack": 877,
+    "RecoilForceUp": 288,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5ae08f0a5acfc408fb1398a1": {
+    "Name": "weapon_izhmash_mosin_rifle_762x54",
+    "RecoilForceBack": 877,
+    "RecoilForceUp": 288,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "61f7c9e189e6fb1a5e3ea78d": {
+    "Name": "weapon_izhmash_mp18_multi",
+    "RecoilForceBack": 753,
+    "RecoilForceUp": 295,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 22
+  },
+  "602a9740da11d6478d5a06dc": {
+    "Name": "weapon_izhmash_pl15_9x19",
+    "RecoilForceBack": 235,
+    "RecoilForceUp": 289,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "59984ab886f7743e98271174": {
+    "Name": "weapon_izhmash_pp-19-01_9x19",
+    "RecoilForceBack": 270,
+    "RecoilForceUp": 58,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5beed0f50db834001c062b12": {
+    "Name": "weapon_izhmash_rpk16_545x39",
+    "RecoilForceBack": 333,
+    "RecoilForceUp": 112,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "576165642459773c7a400233": {
+    "Name": "weapon_izhmash_saiga12k_10_12g",
+    "RecoilForceBack": 526,
+    "RecoilForceUp": 298,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "59f9cabd86f7743a10721f46": {
+    "Name": "weapon_izhmash_saiga_9_9x19",
+    "RecoilForceBack": 246,
+    "RecoilForceUp": 42,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "55801eed4bdc2d89578b4588": {
+    "Name": "weapon_izhmash_sv-98_762x54r",
+    "RecoilForceBack": 711,
+    "RecoilForceUp": 250,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5c46fbd72e2216398b5a8c9c": {
+    "Name": "weapon_izhmash_svd_s_762x54",
+    "RecoilForceBack": 675,
+    "RecoilForceUp": 216,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "576a581d2459771e7b1bc4f1": {
+    "Name": "weapon_izhmeh_mp443_9x19",
+    "RecoilForceBack": 310,
+    "RecoilForceUp": 425,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "54491c4f4bdc2db1078b4568": {
+    "Name": "weapon_izhmeh_mr133_12g",
+    "RecoilForceBack": 522,
+    "RecoilForceUp": 397,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "56dee2bdd2720bc8328b4567": {
+    "Name": "weapon_izhmeh_mr153_12g",
+    "RecoilForceBack": 474,
+    "RecoilForceUp": 348,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "64748cb8de82c85eaf0a273a": {
+    "Name": "weapon_izhmeh_mr43_sawed_off_12g",
+    "RecoilForceBack": 413,
+    "RecoilForceUp": 279,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 23
+  },
+  "5580223e4bdc2d1c128b457f": {
+    "Name": "weapon_izhmeh_mr43e-1c_12g",
+    "RecoilForceBack": 413,
+    "RecoilForceUp": 279,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 23
+  },
+  "5448bd6b4bdc2dfc2f8b4569": {
+    "Name": "weapon_izhmeh_pm_9x18pm",
+    "RecoilForceBack": 265,
+    "RecoilForceUp": 380,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "579204f224597773d619e051": {
+    "Name": "weapon_izhmeh_pm_treaded_9x18pm",
+    "RecoilForceBack": 265,
+    "RecoilForceUp": 380,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "5df8ce05b11454561e39243b": {
+    "Name": "weapon_kac_sr25_762x51",
+    "RecoilForceBack": 356,
+    "RecoilForceUp": 155,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "606dae0ab0e443224b421bb7": {
+    "Name": "weapon_kalashnikov_mp155_12g",
+    "RecoilForceBack": 457,
+    "RecoilForceUp": 341,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "644674a13d52156624001fbc": {
+    "Name": "weapon_kbp_9a91_9x39",
+    "RecoilForceBack": 280,
+    "RecoilForceUp": 110,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 14
+  },
+  "633ec7c2a6918cb895019c6c": {
+    "Name": "weapon_kbp_rsh_12_127x55",
+    "RecoilForceBack": 340,
+    "RecoilForceUp": 493,
+    "RecoilPosZMult": 0.5,
+    "RecolDispersion": 16
+  },
+  "645e0c6b3b381ede770e1cc9": {
+    "Name": "weapon_kbp_vsk94_9x39",
+    "RecoilForceBack": 280,
+    "RecoilForceUp": 110,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 14
+  },
+  "5f2a9575926fd9352339381f": {
+    "Name": "weapon_kel_tec_rfb_762x51",
+    "RecoilForceBack": 307,
+    "RecoilForceUp": 148,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "674fe9a75e51f1c47c04ec23": {
+    "Name": "weapon_kiba_saiga12k_fa_12g",
+    "RecoilForceBack": 526,
+    "RecoilForceUp": 298,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "588892092459774ac91d4b11": {
+    "Name": "weapon_lobaev_dvl-10_308",
+    "RecoilForceBack": 585,
+    "RecoilForceUp": 111,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5d43021ca4b9362eab4b5e25": {
+    "Name": "weapon_lone_star_tx15_designated_marksman_556x45",
+    "RecoilForceBack": 322,
+    "RecoilForceUp": 113,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "669fa3f88abd2662d80eee77": {
+    "Name": "weapon_magnum_research_desert_eagle_l5_127x33",
+    "RecoilForceBack": 330,
+    "RecoilForceUp": 465,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "669fa409933e898cce0c2166": {
+    "Name": "weapon_magnum_research_desert_eagle_l5_9x33r",
+    "RecoilForceBack": 320,
+    "RecoilForceUp": 455,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "669fa39b48fc9f8db6035a0c": {
+    "Name": "weapon_magnum_research_desert_eagle_l6_127x33",
+    "RecoilForceBack": 330,
+    "RecoilForceUp": 465,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "669fa3d876116c89840b1217": {
+    "Name": "weapon_magnum_research_desert_eagle_l6_tiger_127x33",
+    "RecoilForceBack": 330,
+    "RecoilForceUp": 465,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "668fe5a998b5ad715703ddd6": {
+    "Name": "weapon_magnum_research_desert_eagle_mk19_127x33",
+    "RecoilForceBack": 330,
+    "RecoilForceUp": 465,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "6275303a9f372d6ea97f9ec7": {
+    "Name": "weapon_milkor_m32a1_msgl_40x46",
+    "RecoilForceBack": 560,
+    "RecoilForceUp": 238,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 20
+  },
+  "59e6687d86f77411d949b251": {
+    "Name": "weapon_molot_akm_vpo_209_366_TKM",
+    "RecoilForceBack": 386,
+    "RecoilForceUp": 154,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "5a17f98cfcdbcb0980087290": {
+    "Name": "weapon_molot_aps_9x18pm",
+    "RecoilForceBack": 260,
+    "RecoilForceUp": 328,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "587e02ff24597743df3deaeb": {
+    "Name": "weapon_molot_op_sks_762x39",
+    "RecoilForceBack": 360,
+    "RecoilForceUp": 155,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5c501a4d2e221602b412b540": {
+    "Name": "weapon_molot_vepr_hunter_vpo-101_762x51",
+    "RecoilForceBack": 585,
+    "RecoilForceUp": 150,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "59e6152586f77473dc057aa1": {
+    "Name": "weapon_molot_vepr_km_vpo_136_762x39",
+    "RecoilForceBack": 378,
+    "RecoilForceUp": 149,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5de652c31b7e3716273428be": {
+    "Name": "weapon_molot_vpo_215_366tkm",
+    "RecoilForceBack": 486,
+    "RecoilForceUp": 200,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5e870397991fd70db46995c8": {
+    "Name": "weapon_mossberg_590a1_12g",
+    "RecoilForceBack": 494,
+    "RecoilForceUp": 421,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "66ffa9b66e19cc902401c5e8": {
+    "Name": "weapon_mps_aa_12_gen_1_12g",
+    "RecoilForceBack": 243,
+    "RecoilForceUp": 182,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 9
+  },
+  "67124dcfa3541f2a1f0e788b": {
+    "Name": "weapon_mps_aa_12_gen_2_12g",
+    "RecoilForceBack": 241,
+    "RecoilForceUp": 181,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 9
+  },
+  "5df24cf80dee1b22f862e9bc": {
+    "Name": "weapon_orsis_t5000_762x51",
+    "RecoilForceBack": 567,
+    "RecoilForceUp": 141,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5bfea6e90db834001b7347f3": {
+    "Name": "weapon_remington_model_700_762x51",
+    "RecoilForceBack": 670,
+    "RecoilForceUp": 199,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5a7828548dc32e5a9c28b516": {
+    "Name": "weapon_remington_model_870_12g",
+    "RecoilForceBack": 471,
+    "RecoilForceUp": 397,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5a367e5dc4a282000e49738f": {
+    "Name": "weapon_remington_r11_rsass_762x51",
+    "RecoilForceBack": 342,
+    "RecoilForceUp": 153,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "628a60ae6b1d481ff772e9c8": {
+    "Name": "weapon_rifle_dynamics_704_762x39",
+    "RecoilForceBack": 335,
+    "RecoilForceUp": 144,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "66d98233302686954b0c6f81": {
+    "Name": "weapon_rsp30_blue",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "6217726288ed9f0845317459": {
+    "Name": "weapon_rsp30_green",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "675ea3d6312c0a5c4e04e317": {
+    "Name": "weapon_rsp30_newyear",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "62178c4d4ecf221597654e3d": {
+    "Name": "weapon_rsp30_red",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "62178be9d0050232da3485d9": {
+    "Name": "weapon_rsp30_white",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "624c0b3340357b5f566e8766": {
+    "Name": "weapon_rsp30_yellow",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "66d9f1abb16d9aacf5068468": {
+    "Name": "weapon_rsp30_yellow_event",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "628b5638ad252a16da6dd245": {
+    "Name": "weapon_sag_ak545_545x39",
+    "RecoilForceBack": 263,
+    "RecoilForceUp": 91,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "628b9c37a733087d0d7fe84b": {
+    "Name": "weapon_sag_ak545_short_545x39",
+    "RecoilForceBack": 270,
+    "RecoilForceUp": 93,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "673cab3e03c6a20581028bc1": {
+    "Name": "weapon_sako_trg_m10_86x70",
+    "RecoilForceBack": 924,
+    "RecoilForceUp": 428,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5fbcc1d9016cce60e8341ab3": {
+    "Name": "weapon_sig_mcx_gen1_762x35",
+    "RecoilForceBack": 351,
+    "RecoilForceUp": 127,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "65290f395ae2ae97b80fdf2d": {
+    "Name": "weapon_sig_mcx_spear_68x51",
+    "RecoilForceBack": 372,
+    "RecoilForceUp": 130,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "58948c8e86f77409493f7266": {
+    "Name": "weapon_sig_mpx_9x19",
+    "RecoilForceBack": 269,
+    "RecoilForceUp": 51,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "56d59856d2720bd8418b456a": {
+    "Name": "weapon_sig_p226r_9x19",
+    "RecoilForceBack": 275,
+    "RecoilForceUp": 383,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5aafa857e5b5b00018480968": {
+    "Name": "weapon_springfield_m1a_762x51",
+    "RecoilForceBack": 405,
+    "RecoilForceUp": 214,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "62e7c4fba689e8c9c50dfc38": {
+    "Name": "weapon_steyr_aug_a1_556x45",
+    "RecoilForceBack": 258,
+    "RecoilForceUp": 87,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "63171672192e68c5460cebc5": {
+    "Name": "weapon_steyr_aug_a3_m1_556x45",
+    "RecoilForceBack": 241,
+    "RecoilForceUp": 83,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "6718817435e3cfd9550d2c27": {
+    "Name": "weapon_steyr_aug_a3_m1_556x45_blk",
+    "RecoilForceBack": 241,
+    "RecoilForceUp": 83,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "60339954d62c9b14ed777c06": {
+    "Name": "weapon_stmarms_stm_9_9x19",
+    "RecoilForceBack": 226,
+    "RecoilForceUp": 45,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "5fc22d7c187fea44d52eda44": {
+    "Name": "weapon_sword_int_mk_18_mjolnir_86x70",
+    "RecoilForceBack": 1241,
+    "RecoilForceUp": 577,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "5fb64bc92b1b027b1f50bcf2": {
+    "Name": "weapon_tdi_kriss_vector_gen_2_1143x23",
+    "RecoilForceBack": 356,
+    "RecoilForceUp": 59,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 22
+  },
+  "5fc3f2d5900b1d5091531e57": {
+    "Name": "weapon_tdi_kriss_vector_gen_2_9x19",
+    "RecoilForceBack": 315,
+    "RecoilForceUp": 48,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 20
+  },
+  "5ae083b25acfc4001a5fc702": {
+    "Name": "weapon_test_consumable_items",
+    "RecoilForceBack": 325,
+    "RecoilForceUp": 553,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "67d0576f29f580ebc10efd08": {
+    "Name": "weapon_theakguy_ak50_127x99",
+    "RecoilForceBack": 1163,
+    "RecoilForceUp": 624,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 11
+  },
+  "56e0598dd2720bb5668b45a6": {
+    "Name": "weapon_tochmash_pb_9x18pm",
+    "RecoilForceBack": 260,
+    "RecoilForceUp": 380,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "59f98b4986f7746f546d2cef": {
+    "Name": "weapon_tochmash_sr1mp_9x21",
+    "RecoilForceBack": 325,
+    "RecoilForceUp": 442,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "62e14904c2699c0ec93adc47": {
+    "Name": "weapon_tochmash_sr2m_veresk_9x21",
+    "RecoilForceBack": 234,
+    "RecoilForceUp": 54,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "651450ce0e00edc794068371": {
+    "Name": "weapon_tochmash_sr3m_9x39",
+    "RecoilForceBack": 255,
+    "RecoilForceUp": 74,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 13
+  },
+  "57c44b372459772d2b39b8ce": {
+    "Name": "weapon_tochmash_val_9x39",
+    "RecoilForceBack": 270,
+    "RecoilForceUp": 80,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 13
+  },
+  "57838ad32459774a17445cd2": {
+    "Name": "weapon_tochmash_vss_9x39",
+    "RecoilForceBack": 1,
+    "RecoilForceUp": 1,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 1
+  },
+  "5abccb7dd8ce87001773e277": {
+    "Name": "weapon_toz_apb_9x18pm",
+    "RecoilForceBack": 260,
+    "RecoilForceUp": 328,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 8
+  },
+  "6410733d5dd49d77bd07847e": {
+    "Name": "weapon_toz_avt_40_762x54r",
+    "RecoilForceBack": 675,
+    "RecoilForceUp": 175,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "5e848cc2988a8701445df1e8": {
+    "Name": "weapon_toz_ks23m_23x75",
+    "RecoilForceBack": 601,
+    "RecoilForceUp": 467,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "574d967124597745970e7c94": {
+    "Name": "weapon_toz_sks_762x39",
+    "RecoilForceBack": 360,
+    "RecoilForceUp": 155,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "643ea5b23db6f9f57107d9fd": {
+    "Name": "weapon_toz_svt_40_762x54r",
+    "RecoilForceBack": 675,
+    "RecoilForceUp": 175,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 15
+  },
+  "5a38e6bac4a2826c6e06d79b": {
+    "Name": "weapon_toz_toz-106_20g",
+    "RecoilForceBack": 585,
+    "RecoilForceUp": 663,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 20
+  },
+  "571a12c42459771f627b58a0": {
+    "Name": "weapon_toz_tt_762x25tt",
+    "RecoilForceBack": 325,
+    "RecoilForceUp": 553,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "5b3b713c5acfc4330140bd8d": {
+    "Name": "weapon_toz_tt_762x25tt_gold",
+    "RecoilForceBack": 325,
+    "RecoilForceUp": 553,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "65fb023261d5829b2d090755": {
+    "Name": "weapon_usord_m60e4_762x51",
+    "RecoilForceBack": 502,
+    "RecoilForceUp": 107,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "661ceb1b9311543c7104149b": {
+    "Name": "weapon_usord_m60e6_762x51",
+    "RecoilForceBack": 502,
+    "RecoilForceUp": 107,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "661cec09b2c6356b4d0c7a36": {
+    "Name": "weapon_usord_m60e6_762x51_fde",
+    "RecoilForceBack": 502,
+    "RecoilForceUp": 107,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "66015072e9f84d5680039678": {
+    "Name": "weapon_ussr_pd_20x1mm",
+    "RecoilForceBack": 265,
+    "RecoilForceUp": 380,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "676176d362e0497044079f4c": {
+    "Name": "weapon_x_products_x17_scar_17_762x51",
+    "RecoilForceBack": 404,
+    "RecoilForceUp": 162,
+    "RecoilPosZMult": 0.6,
+    "RecolDispersion": 12
+  },
+  "5d52cc5ba4b9367408500062": {
+    "Name": "weapon_zid_ags30_30x29",
+    "RecoilForceBack": 165,
+    "RecoilForceUp": 43,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 45
+  },
+  "64637076203536ad5600c990": {
+    "Name": "weapon_zid_pkm_762x54r",
+    "RecoilForceBack": 515,
+    "RecoilForceUp": 138,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 16
+  },
+  "64ca3d3954fc657e230529cc": {
+    "Name": "weapon_zid_pkp_762x54r",
+    "RecoilForceBack": 515,
+    "RecoilForceUp": 138,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 16
+  },
+  "657857faeff4c850222dff1b": {
+    "Name": "weapon_zid_pktm_762x54r",
+    "RecoilForceBack": 1300,
+    "RecoilForceUp": 210,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 25
+  },
+  "6513ef33e06849f06c0957ca": {
+    "Name": "weapon_zid_rpd_762x39",
+    "RecoilForceBack": 502,
+    "RecoilForceUp": 107,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "65268d8ecb944ff1e90ea385": {
+    "Name": "weapon_zid_rpdn_762x39",
+    "RecoilForceBack": 502,
+    "RecoilForceUp": 107,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 10
+  },
+  "620109578d82e67e7911abf2": {
+    "Name": "weapon_zid_sp81_26x75",
+    "RecoilForceBack": 400,
+    "RecoilForceUp": 170,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 35
+  },
+  "5ea03f7400685063ec28bfa8": {
+    "Name": "weapon_zis_ppsh41_762x25",
+    "RecoilForceBack": 294,
+    "RecoilForceUp": 89,
+    "RecoilPosZMult": 1,
+    "RecolDispersion": 12
+  },
+  "57f3c6bd24597738e730fa2f": {
+    "Name": "weapon_zmz_pp-91-01_9x18pm",
+    "RecoilForceBack": 211,
+    "RecoilForceUp": 50,
+    "RecoilPosZMult": 0.8,
+    "RecolDispersion": 10
+  },
+  "57d14d2524597714373db789": {
+    "Name": "weapon_zmz_pp-91_9x18pm",
+    "RecoilForceBack": 211,
+    "RecoilForceUp": 50,
+    "RecoilPosZMult": 0.8,
+    "RecolDispersion": 10
+  },
+  "57f4c844245977379d5c14d1": {
+    "Name": "weapon_zmz_pp-9_9x18pmm",
+    "RecoilForceBack": 211,
+    "RecoilForceUp": 50,
+    "RecoilPosZMult": 0.8,
+    "RecolDispersion": 10
+  }
+}
